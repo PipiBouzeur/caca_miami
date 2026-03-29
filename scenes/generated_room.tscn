@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://d2guho5xytbr3"]
+
+[ext_resource type="Script" uid="uid://3blir6iymnfy" path="res://room_generator.gd" id="1_m83sd"]
+[ext_resource type="TileSet" uid="uid://br2e4r2gfoptv" path="res://Environment.tres" id="2_c357n"]
+[ext_resource type="PackedScene" uid="uid://b0qcsk0slkptw" path="res://scenes/player.tscn" id="3_vkqvv"]
+[ext_resource type="PackedScene" uid="uid://dr1qspaaofqf5" path="res://scenes/camera_2d.tscn" id="4_dogit"]
+
+[node name="GeneratedRoom" type="Node2D" unique_id=1003443737]
+script = ExtResource("1_m83sd")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=641478853]
+z_index = -10
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 1, 1)
+
+[node name="Floor" type="TileMapLayer" parent="." unique_id=478248047]
+tile_set = ExtResource("2_c357n")
+
+[node name="Walls" type="TileMapLayer" parent="." unique_id=374046841]
+tile_set = ExtResource("2_c357n")
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=465487448]
+
+[node name="Player" parent="." unique_id=1155355707 instance=ExtResource("3_vkqvv")]
+
+[node name="enemis" type="Node2D" parent="." unique_id=1987095083]
+
+[node name="Camera2D" parent="." unique_id=2047626328 instance=ExtResource("4_dogit")]

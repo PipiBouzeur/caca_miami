@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c0k6dvfe56cc7"]
+
+[ext_resource type="Script" uid="uid://cdugpf7dawx1m" path="res://floating_points.gd" id="1_un4sh"]
+
+[node name="FloatingPoints" type="Node2D" unique_id=498041694]
+script = ExtResource("1_un4sh")
+
+[node name="Label" type="Label" parent="." unique_id=196274862]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(1, 1, 0.56078434, 1)
+text = "+400"
+horizontal_alignment = 1
+vertical_alignment = 1

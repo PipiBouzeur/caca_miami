@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://d1a80pyqrfy17"]
+
+[ext_resource type="PackedScene" uid="uid://b0qcsk0slkptw" path="res://scenes/player.tscn" id="1_36trf"]
+[ext_resource type="PackedScene" uid="uid://br5ikkxxihvfm" path="res://scenes/enemy.tscn" id="2_ffxv4"]
+[ext_resource type="Script" uid="uid://52wt4n7up17o" path="res://scenes/ammo_count.gd" id="3_85yof"]
+
+[node name="Room" type="Node2D" unique_id=1143815212]
+
+[node name="Background" type="ColorRect" parent="." unique_id=1834208828]
+z_index = -1
+custom_minimum_size = Vector2(320, 180)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -307.0
+offset_top = -220.0
+offset_right = 166.5
+offset_bottom = 102.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Player" parent="." unique_id=1155355707 instance=ExtResource("1_36trf")]
+position = Vector2(161, 92)
+
+[node name="Enemies" type="Node2D" parent="." unique_id=2080452963]
+
+[node name="Enemy" parent="Enemies" unique_id=471659921 instance=ExtResource("2_ffxv4")]
+position = Vector2(62, 46)
+
+[node name="Enemy2" parent="Enemies" unique_id=630119389 instance=ExtResource("2_ffxv4")]
+position = Vector2(84, 118)
+
+[node name="Enemy3" parent="Enemies" unique_id=1131557263 instance=ExtResource("2_ffxv4")]
+position = Vector2(242, 71)
+
+[node name="Enemy4" parent="Enemies" unique_id=771865123 instance=ExtResource("2_ffxv4")]
+position = Vector2(114, 69)
+
+[node name="Enemy5" parent="Enemies" unique_id=2030569203 instance=ExtResource("2_ffxv4")]
+position = Vector2(136, 141)
+
+[node name="Enemy6" parent="Enemies" unique_id=850305979 instance=ExtResource("2_ffxv4")]
+position = Vector2(294, 94)
+
+[node name="Enemy7" parent="Enemies" unique_id=173358059 instance=ExtResource("2_ffxv4")]
+position = Vector2(229, 171)
+
+[node name="Enemy8" parent="Enemies" unique_id=1869190416 instance=ExtResource("2_ffxv4")]
+position = Vector2(251, 243)
+
+[node name="Enemy9" parent="Enemies" unique_id=608932621 instance=ExtResource("2_ffxv4")]
+position = Vector2(409, 196)
+
+[node name="Enemy10" parent="Enemies" unique_id=1794553410 instance=ExtResource("2_ffxv4")]
+position = Vector2(88, 166)
+
+[node name="Enemy11" parent="Enemies" unique_id=1926664094 instance=ExtResource("2_ffxv4")]
+position = Vector2(110, 238)
+
+[node name="Enemy12" parent="Enemies" unique_id=167254460 instance=ExtResource("2_ffxv4")]
+position = Vector2(268, 191)
+
+[node name="Enemy13" parent="Enemies" unique_id=458795802 instance=ExtResource("2_ffxv4")]
+position = Vector2(185, 135)
+
+[node name="Enemy14" parent="Enemies" unique_id=1699228599 instance=ExtResource("2_ffxv4")]
+position = Vector2(207, 207)
+
+[node name="Enemy15" parent="Enemies" unique_id=974067894 instance=ExtResource("2_ffxv4")]
+position = Vector2(365, 160)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1223414475]
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=228328982]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=1790922316]
+layout_mode = 2
+
+[node name="AmmoCount" type="Label" parent="CanvasLayer/MarginContainer/HBoxContainer" unique_id=1920170420]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+size_flags_vertical = 8
+text = "32/32"
+horizontal_alignment = 2
+script = ExtResource("3_85yof")

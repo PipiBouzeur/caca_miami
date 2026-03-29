@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dwujr2ld1ihla"]
+
+[ext_resource type="Texture2D" uid="uid://dsx2opa0o63gu" path="res://Art/Shell_casing_small.png" id="1_plr2c"]
+[ext_resource type="Script" uid="uid://hvyuovwv8w1t" path="res://scenes/shell_casing.gd" id="2_g81ic"]
+
+[node name="ShellCasing" type="Sprite2D" unique_id=1929333944]
+texture = ExtResource("1_plr2c")
+script = ExtResource("2_g81ic")

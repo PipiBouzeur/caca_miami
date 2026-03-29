@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bs8v5wrakcs1y"]
+
+[ext_resource type="Script" uid="uid://uuhnjbfn40s1" path="res://scenes/stairs.gd" id="1_tpqne"]
+
+[node name="Stairs" type="Area2D" unique_id=1816025188]
+script = ExtResource("1_tpqne")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1618221187]

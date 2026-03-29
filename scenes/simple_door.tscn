@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cgyvy74nigkau"]
+
+[ext_resource type="Script" uid="uid://diqits4asqujx" path="res://simple_door.gd" id="1_u5ep6"]
+[ext_resource type="Texture2D" uid="uid://c0apeya5g0bau" path="res://Art/Doortest.png" id="2_2xmc4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nebu5"]
+size = Vector2(14.875, 3)
+
+[node name="SimpleDoor" type="Node2D" unique_id=831024897]
+script = ExtResource("1_u5ep6")
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=421984040]
+position = Vector2(-6, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D" unique_id=3189789]
+position = Vector2(8, 0)
+texture = ExtResource("2_2xmc4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=1242391377]
+position = Vector2(7.5625, -1.5)
+shape = SubResource("RectangleShape2D_nebu5")

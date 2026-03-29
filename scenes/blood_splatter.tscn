@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dgkhvlbe5ugdu"]
+
+[ext_resource type="Texture2D" uid="uid://dl6vbyk6r4kpp" path="res://Art/BloodSplatter1.png" id="1_jhjh3"]
+[ext_resource type="Script" uid="uid://bu28qaovdoug5" path="res://blood_splatter.gd" id="2_qoec3"]
+[ext_resource type="AudioStream" uid="uid://ic1g1a1a1ah" path="res://Sounds/u_xjrmmgxfru-hit-flesh-02-266309.mp3" id="3_qoec3"]
+
+[node name="BloodSplatter" type="Sprite2D" unique_id=2064102601]
+z_index = -1
+texture = ExtResource("1_jhjh3")
+script = ExtResource("2_qoec3")
+
+[node name="Sound" type="AudioStreamPlayer2D" parent="." unique_id=546116022]
+stream = ExtResource("3_qoec3")

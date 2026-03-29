@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://7mfcdnc1hcn2"]
+
+[ext_resource type="Texture2D" uid="uid://c0apeya5g0bau" path="res://Art/Doortest.png" id="1_hpvv5"]
+[ext_resource type="Script" uid="uid://cmge5ul08k6wm" path="res://scenes/wood.gd" id="1_uvdjg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uvdjg"]
+size = Vector2(12, 3)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_83dcw"]
+radius = 1.0
+
+[node name="Door" type="Node2D" unique_id=2060613427]
+
+[node name="Wood" type="RigidBody2D" parent="." unique_id=578856111]
+mass = 0.2
+angular_damp = 10.0
+script = ExtResource("1_uvdjg")
+
+[node name="Sprite2D" type="Sprite2D" parent="Wood" unique_id=588715735]
+texture = ExtResource("1_hpvv5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wood" unique_id=629848620]
+light_mask = 0
+visibility_layer = 16
+position = Vector2(1, -1.5)
+shape = SubResource("RectangleShape2D_uvdjg")
+
+[node name="Hinge" type="StaticBody2D" parent="." unique_id=1300064072]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hinge" unique_id=1739209881]
+light_mask = 0
+visibility_layer = 16
+position = Vector2(-7, 1)
+shape = SubResource("CircleShape2D_83dcw")
+
+[node name="PinJoint2D" type="PinJoint2D" parent="." unique_id=2020261317]
+position = Vector2(-7, 1)
+node_a = NodePath("../Hinge")
+node_b = NodePath("../Wood")

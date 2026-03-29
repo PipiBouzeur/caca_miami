@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://br5ikkxxihvfm"]
+
+[ext_resource type="Script" uid="uid://54rl680gkkhg" path="res://scenes/enemy.gd" id="1_4ra3w"]
+[ext_resource type="Texture2D" uid="uid://brrunv1k2i3lu" path="res://Art/Player.png" id="2_5uy6h"]
+[ext_resource type="PackedScene" uid="uid://dvxymxuiop3e" path="res://scenes/gun.tscn" id="3_c4w8v"]
+[ext_resource type="Material" uid="uid://cekiugsoim1dq" path="res://Blood_paricles.tres" id="4_5uy6h"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_u8vuu"]
+radius = 7.0
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1155355707]
+modulate = Color(0.9000001, 0, 1, 1)
+z_index = 1
+collision_layer = 2
+collision_mask = 17
+script = ExtResource("1_4ra3w")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1249547177]
+modulate = Color(0.9098039, 0.23137255, 1, 1)
+self_modulate = Color(0.4061371, 0.00011373297, 0.4061342, 1)
+texture = ExtResource("2_5uy6h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1191447169]
+shape = SubResource("CircleShape2D_u8vuu")
+
+[node name="Gun" parent="." unique_id=1316205165 instance=ExtResource("3_c4w8v")]
+
+[node name="BloodParticles" type="GPUParticles2D" parent="." unique_id=647676519]
+emitting = false
+amount = 256
+lifetime = 0.62
+one_shot = true
+explosiveness = 0.76
+randomness = 0.42
+process_material = ExtResource("4_5uy6h")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=208095184]

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dvxymxuiop3e"]
+
+[ext_resource type="Script" uid="uid://b4oh55bnxwneq" path="res://scenes/gun.gd" id="1_x77fm"]
+[ext_resource type="AudioStream" uid="uid://b8pdus1wl6b5t" path="res://Sounds/Hotline Miami/M16.wav" id="2_og67c"]
+[ext_resource type="AudioStream" uid="uid://bwgdqdxu0ud8m" path="res://Sounds/freesound_community-1911-reload-6248.mp3" id="3_gp1hk"]
+[ext_resource type="AudioStream" uid="uid://bik6liw3pl2jw" path="res://Sounds/Hotline Miami/Release.wav" id="3_qd4js"]
+
+[node name="Gun" type="Sprite2D" unique_id=1316205165]
+script = ExtResource("1_x77fm")
+
+[node name="FireGun" type="AudioStreamPlayer2D" parent="." unique_id=55461142]
+stream = ExtResource("2_og67c")
+
+[node name="OutOfAmmoClick" type="AudioStreamPlayer2D" parent="." unique_id=1941695328]
+stream = ExtResource("3_qd4js")
+
+[node name="Reload" type="AudioStreamPlayer2D" parent="." unique_id=717861499]
+stream = ExtResource("3_gp1hk")
+
+[node name="FireRate" type="Timer" parent="." unique_id=1427061605]
+wait_time = 0.1
+one_shot = true
+
+[node name="ReloadTime" type="Timer" parent="." unique_id=608261717]
+wait_time = 0.75
+one_shot = true
+
+[connection signal="timeout" from="ReloadTime" to="." method="_on_reload_time_timeout"]
